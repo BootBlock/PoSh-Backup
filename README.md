@@ -1,3 +1,5 @@
+> NOTE: This is being completely rewritten in Rust, [here](https://github.com/BootBlock/backupGubbins).
+
 # PoSh-Backup
 PoSh-Backup is a powerful, modular, and highly configurable PowerShell solution for backing up files, folders, and even live virtual machines using the free [7-Zip](https://www.7-zip.org/) compression software. Designed with both robustness for server environments and flexibility for power users in mind, it offers enterprise-grade features such as application-consistent backups via VSS and Hyper-V, schedulable automated backup verification, a pre-flight checker to ensure environmental readiness, and an extensible system for transferring archives to multiple remote targets like UNC shares, SFTP, and S3.
 
